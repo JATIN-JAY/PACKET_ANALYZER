@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Win32-MinGW",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/src",
+                "C:/mingw/lib/gcc/mingw32/6.3.0/include/c++",
+                "C:/mingw/lib/gcc/mingw32/6.3.0/include/c++/mingw32",
+                "C:/mingw/lib/gcc/mingw32/6.3.0/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "_WIN32",
+                "WIN32",
+                "__MINGW32__"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseEngine": "tag",
+            "compilerPath": "C:/mingw/bin/g++.exe"
+        }
+    ],
+    "version": 4
+}
